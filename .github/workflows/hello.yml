@@ -1,22 +1,16 @@
-# workflow
-# shoukd have name 
+
+# Workflow
 name: Hello
 
-#On tells when the workflow should run
+# Trigger
 on:
-  workflow_dispatch: 
-  
-  
-# jobs
-#should be inside the workflow
+  workflow_dispatch:
+
+# Jobs
 jobs:
   say-hello:
-  run-on: ubuntu-latest
-  steps:
-  -name: say hello to everyone
-    run: echo "Hello Dosto"
-# Steps
-# should be inside the job
+    runs-on: ubuntu-latest
 
-# Actions
-#should be inside the steps
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
