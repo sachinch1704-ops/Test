@@ -1,6 +1,6 @@
 
 # Workflow
-name: Hello
+name: hello
 
 # Trigger
 on:
