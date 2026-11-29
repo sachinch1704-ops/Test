@@ -14,7 +14,7 @@ jobs:
   run-on: ubuntu-latest
   steps:
   -name: say hello to everyone
-  run: echo "Hello Dosto"
+    run: echo "Hello Dosto"
 # Steps
 # should be inside the job
 
